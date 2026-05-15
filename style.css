@@ -1,0 +1,178 @@
+﻿body {
+    background-color: #effffd;
+}
+
+body p {
+    color: #1f3d2f;
+}
+
+.logo {
+    width: 450px;
+    display: block;
+    margin: 20px auto;
+}
+
+.game-overview {
+    width: 80%;
+    margin: 30px auto;
+    padding: 20px;
+    border: 3px solid #2e8b57;
+    background-color: #e1f5ff;
+    color: #1f3d2f;
+    border-radius: 12px;
+    text-align: center;
+}
+.game-overview h1 {
+    text-align: center;
+    color: #1b5e3b;
+    margin-bottom: 15px;
+}
+
+.game-features {
+    width: 80%;
+    margin: 30px auto;
+    padding: 20px;
+    border: 3px solid #2e8b57;
+    background-color: #e1f5ff;
+    color: #1f3d2f;
+    border-radius: 12px;
+    text-align: center;
+}
+.game-features h1 {
+    text-align: center;
+    color: #1b5e3b;
+    margin-bottom: 15px;
+}
+
+.platform-info {
+    width: 80%;
+    margin: 30px auto;
+    padding: 20px;
+    border: 3px solid #2e8b57;
+    background-color: #e1f5ff;
+    color: #1f3d2f;
+    border-radius: 12px;
+    text-align: center;
+}
+.platform-info h1 {
+    text-align: center;
+    color: #1b5e3b;
+    margin-bottom: 15px;
+}
+
+.screenshots-box {
+    width: 80%;
+    margin: 40px auto;
+    padding: 25px;
+    border: 3px solid #2e8b57;
+    background-color: #e1f5ff;
+    border-radius: 14px;
+    text-align: center;
+}
+
+    .screenshots-box h2 {
+        color: #1b5e3b;
+    }
+
+.game-shot {
+    width: 45%;
+    max-width: 400px;
+    margin: 10px;
+    border: 2px solid #2e8b57;
+    border-radius: 10px;
+}
+
+.call-to-action {
+    width: 80%;
+    margin: 30px auto;
+    padding: 20px;
+    border: 3px solid #2e8b57;
+    background-color: #e1f5ff;
+    color: #1f3d2f;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.call-to-action h1 {
+    text-align: center;
+    color: #1b5e3b;
+    margin-bottom: 15px;
+}
+
+.developer-info {
+    width: 80%;
+    margin: 30px auto;
+    padding: 20px;
+    border: 3px solid #2e8b57;
+    background-color: #e1f5ff;
+    color: #1f3d2f;
+    border-radius: 12px;
+}
+
+.developer-info h1 {
+    text-align: center;
+    color: #1b5e3b;
+    margin-bottom: 15px;
+}
+
+.developer-info p {
+    text-align: left;
+    line-height: 1.6;
+}
+
+.download-btn {
+    background: linear-gradient(to bottom, #3fc17a, #1f8f57, #146b42);
+    color: #d4af37;
+    border: 3px solid #d4af37;
+    border-radius: 14px;
+    padding: 14px 28px;
+    font-size: 18px;
+    font-weight: bold;
+    font-family: Georgia, serif;
+    cursor: pointer;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.35);
+    box-shadow: inset 0 2px 2px rgba(255,255,255,0.35), inset 0 -2px 2px rgba(0,0,0,0.20), 0 4px 10px rgba(0,0,0,0.18);
+    transition: all 0.25s ease;
+}
+
+.download-btn:hover {
+    transform: scale(1.03);
+    box-shadow: inset 0 2px 3px rgba(255,255,255,0.45), inset 0 -2px 3px rgba(0,0,0,0.20), 0 0 10px rgba(46,139,87,0.45), 0 0 20px rgba(46,139,87,0.28), 0 6px 14px rgba(0,0,0,0.22);
+}
+
+.download-btn:active {
+    transform: scale(0.99);
+}
+
+.pitch-document {
+    width: 80%;
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 30px;
+}
+
+.pitch-section {
+    margin-bottom: 30px;
+}
+
+    .pitch-section h2 {
+        margin-bottom: 10px;
+    }
+
+    .pitch-section p {
+        line-height: 1.6;
+        margin-bottom: 15px;
+    }
+
+.video-box {
+    text-align: center;
+    margin-top: 40px;
+}
+
+.game-video {
+    width: 66%;
+    max-width: 900px;
+    border-radius: 10px;
+    display: block;
+    margin: 20px auto;
+}
